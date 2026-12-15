@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .crown { stroke: #0B1324; }
+    .wave { stroke: #005CFF; }
+    @media (prefers-color-scheme: dark) {
+      .crown { stroke: #F1F5FB; }
+      .wave { stroke: #3D82FF; }
+    }
+  </style>
+  <path class="crown" d="M 13 35 L 16 17 L 26 27 L 32 13 L 38 27 L 48 17 L 51 35" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="wave" d="M 12 49 C 22 43, 42 55, 52 49" stroke-width="7.4" stroke-linecap="round"/>
+</svg>

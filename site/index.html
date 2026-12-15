@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>seakee.dev — Seakee</title>
+  <meta name="description" content="Independent software by Seakee — self-hosted developer tools, offline-first privacy utilities, and lightweight Go services." />
+  <link rel="canonical" href="https://seakee.dev/" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="seakee.dev" />
+  <meta property="og:title" content="seakee.dev — Seakee" />
+  <meta property="og:description" content="Software built to stay fast, clear, and yours to run." />
+  <meta property="og:url" content="https://seakee.dev/" />
+  <meta property="og:image" content="https://seakee.dev/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="seakee.dev — Seakee" />
+  <meta name="twitter:description" content="Software built to stay fast, clear, and yours to run." />
+  <meta name="twitter:image" content="https://seakee.dev/assets/og-card.png" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('seakee-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "seakee.dev",
+      "url": "https://seakee.dev/",
+      "author": {
+        "@type": "Person",
+        "name": "Seakee",
+        "url": "https://seakee.dev/",
+        "sameAs": ["https://github.com/seakee"]
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="seakee.dev home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M 13 35 L 16 17 L 26 27 L 32 13 L 38 27 L 48 17 L 51 35" stroke="var(--text)" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 12 49 C 22 43, 42 55, 52 49" stroke="var(--brand)" stroke-width="7.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>seakee<span class="brand-sub">.dev</span></span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#open-source">Open Source</a>
+          <a href="#domains">Subdomains</a>
+        </nav>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <div class="nav-tools">
+          <a class="icon-btn" href="https://github.com/seakee" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" /></svg>
+          </a>
+          <button class="icon-btn" type="button" id="themeBtn" aria-label="Toggle color theme" title="Toggle color theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <button class="hero-emblem logo-anim" id="heroEmblem" type="button" aria-label="Replay seakee mark animation" title="seakee.dev">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path class="draw-path" style="--d:0.04s" pathLength="1" d="M 13 35 L 16 17 L 26 27 L 32 13 L 38 27 L 48 17 L 51 35" stroke="var(--text)" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path class="draw-path" style="--d:0.2s" pathLength="1" d="M 12 49 C 22 43, 42 55, 52 49" stroke="var(--brand)" stroke-width="7.4" stroke-linecap="round" />
+          </svg>
+        </button>
+        <h1>Software built to stay fast, clear, and yours to run.</h1>
+        <p class="hero-bio">
+          I’m Seakee. I build self-hosted developer tools, privacy utilities, and Go services—designed to stay lightweight, transparent, and out of your way.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Selected Work</a>
+          <a class="btn btn-secondary" href="https://github.com/seakee" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" /></svg>
+            <span>GitHub ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Selected Work</div>
+            <h2 class="section-title" id="work-heading">Active products</h2>
+          </div>
+          <p class="section-sub">Built for everyday engineering, designed to run under your own control.</p>
+        </div>
+
+        <div class="product-stack">
+          <article class="product-card reveal">
+            <div class="product-head">
+              <div class="product-id">
+                <div class="domain-row">
+                  <span class="dot-live" aria-hidden="true"></span>
+                  <span>cpamp.seakee.dev</span>
+                </div>
+                <div class="product-title-row">
+                  <h3>CPAMP</h3>
+                  <span class="product-stack-meta">Go · Self-Hosted · MIT</span>
+                </div>
+                <p class="product-desc">
+                  A self-hosted dashboard for CLIProxyAPI. Follow requests as they happen, keep track of token spend, and watch provider quotas from one calm workspace.
+                </p>
+              </div>
+              <div class="product-links">
+                <a class="link-primary" href="https://cpamp.seakee.dev/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+                <a href="https://cpamp-docs.seakee.dev/" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+                <a href="https://cpamp-demo.seakee.dev/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a href="https://github.com/cpamp-hq/cpamp" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="stage-window">
+              <div class="stage-chrome">
+                <div class="chrome-left">
+                  <div class="win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">cpamp.seakee.dev</span>
+                </div>
+                <div class="stage-tabs" role="tablist" aria-label="CPAMP preview views">
+                  <button type="button" role="tab" aria-selected="true" tabindex="0" class="is-active" data-cpamp-tab="overview">Overview</button>
+                  <button type="button" role="tab" aria-selected="false" tabindex="-1" data-cpamp-tab="routing">Routing &amp; Quotas</button>
+                </div>
+              </div>
+
+              <div class="stage-pane is-active" role="tabpanel" data-cpamp-pane="overview">
+                <div class="cpamp-grid">
+                  <div class="panel-box">
+                    <div class="panel-head">
+                      <span>Gateway activity</span>
+                      <span class="panel-sub">Last 24 hours</span>
+                    </div>
+                    <div class="kpi-strip">
+                      <div class="kpi-cell">
+                        <div class="kpi-label">Requests</div>
+                        <div class="kpi-num" id="cpampReqCount">1,428</div>
+                      </div>
+                      <div class="kpi-cell">
+                        <div class="kpi-label">Success</div>
+                        <div class="kpi-num is-ok">99.4%</div>
+                      </div>
+                      <div class="kpi-cell">
+                        <div class="kpi-label">Spend</div>
+                        <div class="kpi-num is-brand" id="cpampCost">$14.86</div>
+                      </div>
+                    </div>
+                    <div class="spark-wrap">
+                      <svg viewBox="0 0 420 92" preserveAspectRatio="none" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="cpampFill" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.22" />
+                            <stop offset="100%" stop-color="var(--brand)" stop-opacity="0" />
+                          </linearGradient>
+                        </defs>
+                        <path class="spark-area" d="M 0 74 C 32 70, 48 52, 82 54 C 118 56, 134 32, 168 36 C 202 40, 224 62, 256 46 C 292 28, 318 18, 352 24 C 380 29, 398 14, 420 12 L 420 92 L 0 92 Z" fill="url(#cpampFill)" />
+                        <path class="spark-line" pathLength="1" d="M 0 74 C 32 70, 48 52, 82 54 C 118 56, 134 32, 168 36 C 202 40, 224 62, 256 46 C 292 28, 318 18, 352 24 C 380 29, 398 14, 420 12" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="panel-box">
+                    <div class="panel-head">
+                      <span>Recent requests</span>
+                      <span class="panel-sub">Streaming live</span>
+                    </div>
+                    <div class="stream-table">
+                      <div class="stream-header">
+                        <span>Time</span>
+                        <span>Model</span>
+                        <span class="hide-sm">Account</span>
+                        <span class="hide-sm">Tokens</span>
+                        <span class="stream-header-right">Latency</span>
+                      </div>
+                      <div id="cpampStream"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-pane" role="tabpanel" data-cpamp-pane="routing">
+                <div class="routing-layout">
+                  <div class="route-canvas">
+                    <svg viewBox="0 0 540 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Clients routing through CPAMP to model providers">
+                      <path class="route-wire" d="M 118 36 C 204 36, 204 100, 270 100 C 336 100, 336 36, 422 36" />
+                      <path class="route-wire" d="M 118 100 L 422 100" />
+                      <path class="route-wire" d="M 118 164 C 204 164, 204 100, 270 100 C 336 100, 336 164, 422 164" />
+                      <path class="route-pulse" d="M 118 36 C 204 36, 204 100, 270 100 C 336 100, 336 36, 422 36" />
+                      <path class="route-pulse p2" d="M 118 100 L 422 100" />
+                      <path class="route-pulse p3" d="M 118 164 C 204 164, 204 100, 270 100 C 336 100, 336 164, 422 164" />
+                      <g font-family="ui-monospace, Menlo, monospace" font-size="11.5">
+                        <rect x="8" y="18" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="63" y="40" text-anchor="middle" fill="var(--text)">Claude Code</text>
+                        <rect x="8" y="82" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="63" y="104" text-anchor="middle" fill="var(--text)">Codex CLI</text>
+                        <rect x="8" y="146" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="63" y="168" text-anchor="middle" fill="var(--text)">SDK Clients</text>
+
+                        <rect x="220" y="76" width="100" height="48" rx="12" fill="var(--brand)" />
+                        <text x="270" y="105" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="13">CPAMP</text>
+
+                        <rect x="422" y="18" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="477" y="40" text-anchor="middle" fill="var(--text)">Anthropic</text>
+                        <rect x="422" y="82" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="477" y="104" text-anchor="middle" fill="var(--text)">Gemini</text>
+                        <rect x="422" y="146" width="110" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" />
+                        <text x="477" y="168" text-anchor="middle" fill="var(--text)">OpenAI</text>
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="panel-box">
+                    <div class="panel-head">
+                      <span>Quota windows</span>
+                      <span class="panel-sub">Healthy</span>
+                    </div>
+                    <div class="quota-list">
+                      <div class="quota-row">
+                        <div class="quota-top"><span>claude-pro</span><span class="s-muted">84% left</span></div>
+                        <div class="quota-bar"><div class="quota-fill is-ok" style="width:84%"></div></div>
+                      </div>
+                      <div class="quota-row">
+                        <div class="quota-top"><span>vertex-hk</span><span class="s-muted">92% left</span></div>
+                        <div class="quota-bar"><div class="quota-fill is-ok" style="width:92%"></div></div>
+                      </div>
+                      <div class="quota-row">
+                        <div class="quota-top"><span>codex-team</span><span class="s-muted">61% left</span></div>
+                        <div class="quota-bar"><div class="quota-fill" style="width:61%"></div></div>
+                      </div>
+                      <div class="quota-row">
+                        <div class="quota-top"><span>backup-key</span><span class="s-muted">28% left</span></div>
+                        <div class="quota-bar"><div class="quota-fill is-warn" style="width:28%"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="maskrailCard">
+            <div class="product-head">
+              <div class="product-id">
+                <div class="domain-row">
+                  <span class="dot-live" aria-hidden="true"></span>
+                  <span>www.maskrail.com</span>
+                </div>
+                <div class="product-title-row">
+                  <h3>MaskRail</h3>
+                  <span class="product-stack-meta">TypeScript · Offline-First · AGPL-3.0</span>
+                </div>
+                <p class="product-desc">
+                  Clean sensitive details out of logs, screenshots, and PDFs before you share them. Everything runs locally in memory—available in the browser, from the terminal, or over MCP.
+                </p>
+              </div>
+              <div class="product-links">
+                <a class="link-primary" href="https://www.maskrail.com/" target="_blank" rel="noopener noreferrer">Open App ↗</a>
+                <a href="https://doc.maskrail.com/" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+                <a href="https://github.com/seakee/MaskRail" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="stage-window">
+              <div class="stage-chrome">
+                <div class="chrome-left">
+                  <div class="win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <span class="chrome-url">www.maskrail.com</span>
+                </div>
+                <div class="stage-tabs" role="tablist" aria-label="MaskRail preview views">
+                  <button type="button" role="tab" aria-selected="true" tabindex="0" class="is-active" data-mr-tab="text">Text &amp; Logs</button>
+                  <button type="button" role="tab" aria-selected="false" tabindex="-1" data-mr-tab="media">Images &amp; PDFs</button>
+                </div>
+              </div>
+
+              <div class="stage-pane is-active" role="tabpanel" data-mr-pane="text">
+                <div class="mr-stage-grid">
+                  <div class="mr-editor" id="mrCodebox">
+                    <div class="mr-scan" aria-hidden="true"></div>
+                    <div class="mr-line"><span class="mr-ln">01</span><span class="mr-key">OPENAI_API_KEY=</span><span class="mr-token is-masked" data-raw="sk-proj-9f8a2c7e4b1d09aa" data-masked="[OPENAI_KEY]">[OPENAI_KEY]</span></div>
+                    <div class="mr-line"><span class="mr-ln">02</span><span class="mr-key">DATABASE_URL=</span><span class="mr-token is-masked" data-raw="postgres://ops:s3cr3t@10.42.8.19/prod" data-masked="[DATABASE_URI]">[DATABASE_URI]</span></div>
+                    <div class="mr-line"><span class="mr-ln">03</span><span class="mr-key">Authorization:</span><span class="mr-token is-masked" data-raw="Bearer eyJhbGciOiJIUzI1NiJ9..." data-masked="[JWT_TOKEN]">[JWT_TOKEN]</span></div>
+                    <div class="mr-line"><span class="mr-ln">04</span><span class="mr-key">customer_id=</span><span class="mr-token is-masked" data-raw="alice.chen@acme-corp.io" data-masked="[EMAIL]">[EMAIL]</span></div>
+                    <div class="mr-line"><span class="mr-ln">05</span><span class="mr-key">remote_addr=</span><span class="mr-token is-masked" data-raw="203.0.113.42" data-masked="[IPV4]">[IPV4]</span></div>
+                  </div>
+                  <div class="mr-sidebar">
+                    <div class="mr-sidebar-top">
+                      <span class="mr-pill">● 0 bytes uploaded</span>
+                      <div class="mr-summary-list">
+                        <div class="mr-summary-row"><span>Built-in rules</span><code>116 rules / 20 packs</code></div>
+                        <div class="mr-summary-row"><span>Execution</span><code>Local memory only</code></div>
+                        <div class="mr-summary-row"><span>Interfaces</span><code>Web · CLI · MCP</code></div>
+                      </div>
+                    </div>
+                    <button type="button" class="mr-action-btn" id="mrReplayBtn">Show original input</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-pane" role="tabpanel" data-mr-pane="media">
+                <div class="mr-media-grid">
+                  <div class="media-card">
+                    <div class="panel-head">
+                      <span>Image redaction</span>
+                      <span class="panel-sub">EXIF &amp; GPS stripped</span>
+                    </div>
+                    <div class="media-mock">
+                      <div class="media-mock-head">
+                        <span>screenshot_prod.png</span>
+                        <span class="media-mock-badge">Cleaned</span>
+                      </div>
+                      <div class="media-mock-body">
+                        <div>Account &nbsp;&nbsp;<span class="redact-bar" style="width:128px"></span></div>
+                        <div>API Token <span class="redact-blur" style="width:168px"></span></div>
+                        <div>Region &nbsp;&nbsp;&nbsp;<span style="color:var(--text-2)">ap-northeast-1</span></div>
+                      </div>
+                      <div class="media-mock-foot">Blur · Mosaic · Solid fill</div>
+                    </div>
+                    <p class="media-meta">Cover tokens, emails, and regions in screenshots with mosaic or solid bars while stripping hidden metadata.</p>
+                  </div>
+
+                  <div class="media-card">
+                    <div class="panel-head">
+                      <span>PDF redaction</span>
+                      <span class="panel-sub">Page-by-page rebuild</span>
+                    </div>
+                    <div class="media-mock">
+                      <div class="media-mock-head">
+                        <span>invoice_2026.pdf</span>
+                        <span class="media-mock-badge">No text layer</span>
+                      </div>
+                      <div class="media-mock-body">
+                        <div>Holder &nbsp;&nbsp;&nbsp;<span class="redact-bar" style="width:112px"></span></div>
+                        <div>Card No. &nbsp;<span class="redact-bar" style="width:154px"></span></div>
+                        <div>Total &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:var(--text-2)">$240.00</span></div>
+                      </div>
+                      <div class="media-mock-foot">Hidden copyable text removed</div>
+                    </div>
+                    <p class="media-meta">Rebuilds each redacted page so covered text cannot be copied or recovered from the PDF structure.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="open-source" aria-labelledby="oss-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Open Source</div>
+            <h2 class="section-title" id="oss-heading">Libraries &amp; server utilities</h2>
+          </div>
+          <a class="section-sub" href="https://github.com/seakee?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all on GitHub ↗</a>
+        </div>
+
+        <div class="dir-group reveal">
+          <div class="dir-label">Web &amp; Application Foundations</div>
+          <div class="dir-list">
+            <a class="dir-row" href="https://github.com/seakee/go-api" target="_blank" rel="noopener noreferrer">
+              <div class="dir-name">go-api</div>
+              <div class="dir-desc">A lightweight Go framework for writing clean, fast HTTP APIs.</div>
+              <div class="dir-meta"><span>Go · MIT</span><span class="dir-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <div class="dir-row">
+              <div class="dir-name-stack">
+                <a class="dir-name-link" href="https://github.com/seakee/dudu-admin" target="_blank" rel="noopener noreferrer">dudu-admin</a>
+                <a class="dir-subrepo-link" href="https://github.com/seakee/dudu-admin-api" target="_blank" rel="noopener noreferrer">+ dudu-admin-api ↗</a>
+              </div>
+              <div class="dir-desc">An admin starter pairing a Go backend with a Vue 3 interface, role permissions, and audit trails.</div>
+              <div class="dir-meta">
+                <span>Go / Vue 3 · MIT</span>
+                <a class="dir-arrow" href="https://github.com/seakee/dudu-admin" target="_blank" rel="noopener noreferrer" aria-label="Open dudu-admin on GitHub">↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dir-group reveal">
+          <div class="dir-label">Networking &amp; Operations</div>
+          <div class="dir-list">
+            <a class="dir-row" href="https://github.com/seakee/dudu-proxy" target="_blank" rel="noopener noreferrer">
+              <div class="dir-name">dudu-proxy</div>
+              <div class="dir-desc">An HTTP and SOCKS5 proxy server with access control, rate limits, and fault isolation.</div>
+              <div class="dir-meta"><span>Go · MIT</span><span class="dir-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="dir-row" href="https://github.com/seakee/dockmon" target="_blank" rel="noopener noreferrer">
+              <div class="dir-name">dockmon</div>
+              <div class="dir-desc">A small Go service that streams Docker container logs straight into MySQL.</div>
+              <div class="dir-meta"><span>Go · MIT</span><span class="dir-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="dir-row" href="https://github.com/seakee/dudu-probe" target="_blank" rel="noopener noreferrer">
+              <div class="dir-name">dudu-probe</div>
+              <div class="dir-desc">A single-binary server monitor for tracking system health, network latency, and remote updates.</div>
+              <div class="dir-meta"><span>Go · MIT</span><span class="dir-arrow" aria-hidden="true">↗</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="domains" aria-labelledby="domains-heading">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">*.seakee.dev</div>
+            <h2 class="section-title" id="domains-heading">Elsewhere on this domain</h2>
+          </div>
+        </div>
+        <div class="hub-strip">
+          <a class="hub-item" href="https://cpamp.seakee.dev/" target="_blank" rel="noopener noreferrer">
+            <div class="hub-host"><span>cpamp.seakee.dev</span><span aria-hidden="true">↗</span></div>
+            <div class="hub-desc">CPAMP overview and releases</div>
+          </a>
+          <a class="hub-item" href="https://cpamp-docs.seakee.dev/" target="_blank" rel="noopener noreferrer">
+            <div class="hub-host"><span>cpamp-docs.seakee.dev</span><span aria-hidden="true">↗</span></div>
+            <div class="hub-desc">Guides and deployment docs</div>
+          </a>
+          <a class="hub-item" href="https://cpamp-demo.seakee.dev/" target="_blank" rel="noopener noreferrer">
+            <div class="hub-host"><span>cpamp-demo.seakee.dev</span><span aria-hidden="true">↗</span></div>
+            <div class="hub-desc">Interactive sandbox</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-left">
+        <span class="footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M 13 35 L 16 17 L 26 27 L 32 13 L 38 27 L 48 17 L 51 35" stroke="var(--text)" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 12 49 C 22 43, 42 55, 52 49" stroke="var(--brand)" stroke-width="7.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>© 2026 seakee.dev</span>
+        <span>·</span>
+        <span>Plain HTML &amp; CSS, zero trackers</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/seakee" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
