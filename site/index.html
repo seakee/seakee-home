@@ -117,13 +117,20 @@
           <article class="product-card reveal">
             <div class="product-head">
               <div class="product-id">
-                <div class="domain-row">
-                  <span class="dot-live" aria-hidden="true"></span>
-                  <span>cpamp.seakee.dev</span>
-                </div>
-                <div class="product-title-row">
-                  <h3>CPAMP</h3>
-                  <span class="product-stack-meta">Go · Self-Hosted · MIT</span>
+                <div class="product-identity">
+                  <span class="product-icon product-icon-cpamp" aria-hidden="true">
+                    <img src="assets/cpamp-mark.svg" alt="" width="34" height="34" />
+                  </span>
+                  <div class="product-heading-group">
+                    <div class="product-title-row">
+                      <h3>CPAMP</h3>
+                      <span class="product-stack-meta">Go · Self-Hosted · MIT</span>
+                    </div>
+                    <div class="domain-row">
+                      <span class="dot-live" aria-hidden="true"></span>
+                      <span>cpamp.seakee.dev</span>
+                    </div>
+                  </div>
                 </div>
                 <p class="product-desc">
                   A self-hosted dashboard for CLIProxyAPI. Follow requests as they happen, keep track of token spend, and watch provider quotas from one calm workspace.
@@ -171,16 +178,28 @@
                       </div>
                     </div>
                     <div class="spark-wrap">
-                      <svg viewBox="0 0 420 92" preserveAspectRatio="none" aria-hidden="true">
+                      <svg viewBox="0 0 420 96" preserveAspectRatio="none" aria-hidden="true">
                         <defs>
                           <linearGradient id="cpampFill" x1="0" y1="0" x2="0" y2="1">
                             <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.22" />
                             <stop offset="100%" stop-color="var(--brand)" stop-opacity="0" />
                           </linearGradient>
                         </defs>
-                        <path class="spark-area" d="M 0 74 C 32 70, 48 52, 82 54 C 118 56, 134 32, 168 36 C 202 40, 224 62, 256 46 C 292 28, 318 18, 352 24 C 380 29, 398 14, 420 12 L 420 92 L 0 92 Z" fill="url(#cpampFill)" />
-                        <path class="spark-line" pathLength="1" d="M 0 74 C 32 70, 48 52, 82 54 C 118 56, 134 32, 168 36 C 202 40, 224 62, 256 46 C 292 28, 318 18, 352 24 C 380 29, 398 14, 420 12" />
+                        <line class="spark-grid" x1="0" y1="20" x2="420" y2="20" />
+                        <line class="spark-grid" x1="0" y1="48" x2="420" y2="48" />
+                        <line class="spark-grid" x1="0" y1="76" x2="420" y2="76" />
+                        <path class="spark-area" d="M 0 72 C 32 66, 48 44, 82 47 C 118 50, 134 26, 168 30 C 202 34, 224 56, 256 38 C 292 20, 318 14, 352 21 C 380 26, 396 15, 414 14 L 414 96 L 0 96 Z" fill="url(#cpampFill)" />
+                        <path class="spark-line" pathLength="1" d="M 0 72 C 32 66, 48 44, 82 47 C 118 50, 134 26, 168 30 C 202 34, 224 56, 256 38 C 292 20, 318 14, 352 21 C 380 26, 396 15, 414 14" />
+                        <circle class="spark-pulse" cx="414" cy="14" r="6" />
+                        <circle class="spark-dot" cx="414" cy="14" r="3" />
                       </svg>
+                      <div class="spark-axis" aria-hidden="true">
+                        <span>00:00</span>
+                        <span>06:00</span>
+                        <span>12:00</span>
+                        <span>18:00</span>
+                        <span>Now</span>
+                      </div>
                     </div>
                   </div>
 
@@ -265,16 +284,23 @@
           <article class="product-card reveal" id="maskrailCard">
             <div class="product-head">
               <div class="product-id">
-                <div class="domain-row">
-                  <span class="dot-live" aria-hidden="true"></span>
-                  <span>www.maskrail.com</span>
-                </div>
-                <div class="product-title-row">
-                  <h3>MaskRail</h3>
-                  <span class="product-stack-meta">TypeScript · Offline-First · AGPL-3.0</span>
+                <div class="product-identity">
+                  <span class="product-icon product-icon-maskrail" aria-hidden="true">
+                    <img src="assets/maskrail-mark.svg" alt="" width="44" height="44" />
+                  </span>
+                  <div class="product-heading-group">
+                    <div class="product-title-row">
+                      <h3>MaskRail</h3>
+                      <span class="product-stack-meta">TypeScript · Offline-First · AGPL-3.0</span>
+                    </div>
+                    <div class="domain-row">
+                      <span class="dot-live" aria-hidden="true"></span>
+                      <span>www.maskrail.com</span>
+                    </div>
+                  </div>
                 </div>
                 <p class="product-desc">
-                  Clean sensitive details out of logs, screenshots, and PDFs before you share them. Everything runs locally in memory—available in the browser, from the terminal, or over MCP.
+                  Clean sensitive details out of logs, screenshots, and PDFs before sharing. Everything stays in local memory—across Web, CLI, and MCP.
                 </p>
               </div>
               <div class="product-links">
@@ -392,7 +418,7 @@
                 <a class="dir-name-link" href="https://github.com/seakee/dudu-admin" target="_blank" rel="noopener noreferrer">dudu-admin</a>
                 <a class="dir-subrepo-link" href="https://github.com/seakee/dudu-admin-api" target="_blank" rel="noopener noreferrer">+ dudu-admin-api ↗</a>
               </div>
-              <div class="dir-desc">An admin starter pairing a Go backend with a Vue 3 interface, role permissions, and audit trails.</div>
+              <div class="dir-desc">A full-stack admin starter pairing Go with Vue 3, role access, and audit logs.</div>
               <div class="dir-meta">
                 <span>Go / Vue 3 · MIT</span>
                 <a class="dir-arrow" href="https://github.com/seakee/dudu-admin" target="_blank" rel="noopener noreferrer" aria-label="Open dudu-admin on GitHub">↗</a>
@@ -416,7 +442,7 @@
             </a>
             <a class="dir-row" href="https://github.com/seakee/dudu-probe" target="_blank" rel="noopener noreferrer">
               <div class="dir-name">dudu-probe</div>
-              <div class="dir-desc">A single-binary server monitor for tracking system health, network latency, and remote updates.</div>
+              <div class="dir-desc">A single-binary server monitor for system health, latency, and remote updates.</div>
               <div class="dir-meta"><span>Go · MIT</span><span class="dir-arrow" aria-hidden="true">↗</span></div>
             </a>
           </div>
