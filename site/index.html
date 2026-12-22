@@ -6,7 +6,10 @@
   <meta name="color-scheme" content="light dark" />
   <title>seakee.dev — Seakee</title>
   <meta name="description" content="Independent software by Seakee — self-hosted developer tools, offline-first privacy utilities, and lightweight Go services." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://seakee.dev/" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <link rel="describedby" type="text/markdown" href="https://seakee.dev/llms.txt" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="seakee.dev" />
@@ -34,15 +37,165 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "seakee.dev",
-      "url": "https://seakee.dev/",
-      "author": {
-        "@type": "Person",
-        "name": "Seakee",
-        "url": "https://seakee.dev/",
-        "sameAs": ["https://github.com/seakee"]
-      }
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://seakee.dev/#person",
+          "name": "Seakee",
+          "url": "https://seakee.dev/",
+          "description": "Independent software engineer building self-hosted developer tools, offline-first privacy utilities, and lightweight Go services.",
+          "sameAs": [
+            "https://github.com/seakee",
+            "https://github.com/cpamp-hq",
+            "https://hub.docker.com/u/seakee"
+          ],
+          "knowsAbout": [
+            "Go",
+            "TypeScript",
+            "Self-Hosted Developer Tools",
+            "AI Gateway Observability",
+            "Offline-First Privacy Redaction"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://seakee.dev/#website",
+          "url": "https://seakee.dev/",
+          "name": "seakee.dev",
+          "inLanguage": "en",
+          "author": { "@id": "https://seakee.dev/#person" },
+          "publisher": { "@id": "https://seakee.dev/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://seakee.dev/#profilepage",
+          "url": "https://seakee.dev/",
+          "name": "seakee.dev — Seakee",
+          "inLanguage": "en",
+          "isPartOf": { "@id": "https://seakee.dev/#website" },
+          "mainEntity": { "@id": "https://seakee.dev/#person" },
+          "primaryImageOfPage": "https://seakee.dev/assets/og-card.png"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://cpamp.seakee.dev/#software",
+          "name": "CPAMP",
+          "url": "https://cpamp.seakee.dev/",
+          "codeRepository": "https://github.com/cpamp-hq/cpamp",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Linux, macOS, Windows, Docker",
+          "license": "https://opensource.org/licenses/MIT",
+          "creator": { "@id": "https://seakee.dev/#person" },
+          "description": "Self-hosted AI gateway observability, token cost analytics, and management dashboard for CLIProxyAPI.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.maskrail.com/#software",
+          "name": "MaskRail",
+          "url": "https://www.maskrail.com/",
+          "codeRepository": "https://github.com/seakee/MaskRail",
+          "applicationCategory": "SecurityApplication",
+          "operatingSystem": "Web, Linux, macOS, Windows",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.en.html",
+          "creator": { "@id": "https://seakee.dev/#person" },
+          "description": "Offline-first local redaction tool for logs, secrets, screenshots, and PDFs across Web, CLI, and MCP.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://seakee.dev/#open-source",
+          "name": "Open Source Libraries & Server Utilities by Seakee",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "go-api",
+                "description": "A lightweight Go framework for writing clean, fast HTTP APIs.",
+                "codeRepository": "https://github.com/seakee/go-api",
+                "programmingLanguage": "Go",
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "dudu-admin",
+                "description": "A full-stack admin starter pairing Go with Vue 3, role access, and audit logs.",
+                "codeRepository": "https://github.com/seakee/dudu-admin",
+                "programmingLanguage": ["Go", "Vue"],
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "dudu-admin-api",
+                "description": "Backend API for the dudu-admin full-stack admin starter.",
+                "codeRepository": "https://github.com/seakee/dudu-admin-api",
+                "programmingLanguage": "Go",
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "dudu-proxy",
+                "description": "An HTTP and SOCKS5 proxy server with access control, rate limits, and fault isolation.",
+                "codeRepository": "https://github.com/seakee/dudu-proxy",
+                "programmingLanguage": "Go",
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "dockmon",
+                "description": "A small Go service that streams Docker container logs straight into MySQL.",
+                "codeRepository": "https://github.com/seakee/dockmon",
+                "programmingLanguage": "Go",
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "dudu-probe",
+                "description": "A single-binary server monitor for system health, latency, and remote updates.",
+                "codeRepository": "https://github.com/seakee/dudu-probe",
+                "programmingLanguage": "Go",
+                "license": "https://opensource.org/licenses/MIT",
+                "author": { "@id": "https://seakee.dev/#person" }
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
 </head>
