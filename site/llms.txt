@@ -1,0 +1,65 @@
+# seakee.dev
+
+> Author and ecosystem hub for Seakee — independent software engineer building self-hosted developer tools, offline-first privacy utilities, and lightweight Go services.
+
+Homepage: https://seakee.dev/
+Canonical hub: https://seakee.dev/
+
+## About Seakee
+
+Seakee is an independent software engineer who builds self-hosted developer tools, offline-first privacy utilities, and lightweight Go services — designed to stay fast, transparent, and yours to run.
+
+- GitHub: https://github.com/seakee
+- Organization: https://github.com/cpamp-hq
+- Docker Hub: https://hub.docker.com/u/seakee
+
+## Active Flagship Products
+
+### CPAMP
+
+- Website: https://cpamp.seakee.dev/
+- Docs: https://cpamp-docs.seakee.dev/
+- Live Demo: https://cpamp-demo.seakee.dev/
+- llms.txt: https://cpamp.seakee.dev/llms.txt
+- Docs llms.txt: https://cpamp-docs.seakee.dev/llms.txt
+- GitHub: https://github.com/cpamp-hq/cpamp
+- Stack: Go · Self-Hosted · MIT
+- Description: A self-hosted AI gateway observability and management panel for CLIProxyAPI. Follow requests as they happen, track token spend, and watch provider quotas from one calm workspace.
+
+### MaskRail
+
+- Website: https://www.maskrail.com/
+- Docs: https://doc.maskrail.com/
+- llms.txt: https://www.maskrail.com/llms.txt
+- Docs llms.txt: https://doc.maskrail.com/llms.txt
+- GitHub: https://github.com/seakee/MaskRail
+- npm: `@maskrail/mcp`, `@maskrail/cli`
+- Stack: TypeScript · Offline-First · AGPL-3.0
+- Description: Offline-first local redaction for text, logs, screenshots, and PDFs across Web, CLI, and MCP. Everything stays in local memory — 0 bytes uploaded, 116 rules / 20 packs.
+
+## Open Source Libraries & Server Utilities
+
+### Web & Application Foundations
+
+- [go-api](https://github.com/seakee/go-api) — Go · MIT — A lightweight Go framework for writing clean, fast HTTP APIs.
+- [dudu-admin](https://github.com/seakee/dudu-admin) + [dudu-admin-api](https://github.com/seakee/dudu-admin-api) — Go / Vue 3 · MIT — A full-stack admin starter pairing Go with Vue 3, role access, and audit logs.
+
+### Networking & Operations
+
+- [dudu-proxy](https://github.com/seakee/dudu-proxy) — Go · MIT — An HTTP and SOCKS5 proxy server with access control, rate limits, and fault isolation.
+- [dockmon](https://github.com/seakee/dockmon) — Go · MIT — A small Go service that streams Docker container logs straight into MySQL.
+- [dudu-probe](https://github.com/seakee/dudu-probe) — Go · MIT — A single-binary server monitor for system health, latency, and remote updates.
+
+Browse all repositories: https://github.com/seakee?tab=repositories
+
+## *.seakee.dev Subdomains
+
+- [seakee.dev](https://seakee.dev/) — Author and ecosystem hub homepage
+- [cpamp.seakee.dev](https://cpamp.seakee.dev/) — CPAMP overview and releases
+- [cpamp-docs.seakee.dev](https://cpamp-docs.seakee.dev/) — CPAMP guides and deployment docs
+- [cpamp-demo.seakee.dev](https://cpamp-demo.seakee.dev/) — Interactive CPAMP demo; a synthetic sandbox with sample data only, not a live installation
+
+## Agent Skills Discovery
+
+- Machine-readable skill index: https://seakee.dev/.well-known/agent-skills/index.json
+- Skill: [seakee-ecosystem](https://seakee.dev/.well-known/agent-skills/seakee-ecosystem/SKILL.md) — routes agents to the right Seakee project and its docs, `llms.txt`, and GitHub repository.

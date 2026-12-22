@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "seakee-ecosystem",
+      "type": "skill-md",
+      "description": "Route AI agents to the right Seakee project — CPAMP for CLIProxyAPI gateway observability and operations, MaskRail for zero-upload local redaction, or the Go libraries and server utilities.",
+      "url": "/.well-known/agent-skills/seakee-ecosystem/SKILL.md",
+      "digest": "sha256:73e491f19b99d7ee0e338813c797c55de76601b305ad0f024377c6e11ee54c13"
+    }
+  ]
+}
